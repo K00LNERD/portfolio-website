@@ -27,6 +27,7 @@ const HeroSection = () => {
           backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
+          transform: 'scale(1.2)',
         }}
       >
         {/* Overlay for readability - lighter overlay */}
