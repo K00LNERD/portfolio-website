@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ChevronDown, Linkedin, Github, Mail, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBackground from "@/assets/hero-background.jpg";
+import heroBackground from "@/assets/hero-background-3.jpeg";
 import profilePicture from "@/assets/PXL_20250809_130016659~2.jpg";
 
 const HeroSection = () => {
