@@ -43,6 +43,7 @@ import yoloImage1 from "@/assets/yolo-1.jpeg";
 import yoloImage2 from "@/assets/yolo-2.jpeg";
 import yoloImage3 from "@/assets/yolo-3.jpeg";
 import homeImage1 from "@/assets/home-1.png";
+import gountslateImage from "@/assets/Gountslate.jpeg";
 
 const Index = () => {
   return (
@@ -345,7 +346,8 @@ const Index = () => {
                       technologies={["Arduino", "ML", "Flex Sensors", "Python"]}
                       category="Accessibility"
                       year="2020"
-                      githubUrl="https://github.com/K00LNERD"
+                      image={gountslateImage}
+                      githubUrl="https://github.com/K00LNERD/Gauntslate/tree/master"
                     />
                   </div>
                   <div className="flex-shrink-0 w-96 snap-start">
