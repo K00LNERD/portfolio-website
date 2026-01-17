@@ -45,7 +45,7 @@ import yoloImage3 from "@/assets/yolo-3.jpeg";
 import homeImage1 from "@/assets/home-1.png";
 import gountslateImage from "@/assets/Gountslate.jpeg";
 import robotImage from "@/assets/robot.jpeg";
-import mapImage from "@/assets/map.jpeg";
+import mapImage from "@/assets/map.png";
 
 const Index = () => {
   return (
