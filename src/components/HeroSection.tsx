@@ -89,11 +89,8 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="relative"
           >
-            {/* Profile picture container with glow */}
-            <div className="relative group">
-              {/* Animated glow ring */}
-              <div className="absolute -inset-2 bg-gradient-to-r from-primary via-secondary to-primary rounded-full blur-xl opacity-50 group-hover:opacity-75 transition-opacity animate-pulse-glow" />
-              
+            {/* Profile picture container */}
+            <div className="relative">
               {/* Profile picture */}
               <div className="relative w-40 h-40 md:w-52 md:h-52 lg:w-64 lg:h-64 rounded-full overflow-hidden border-4 border-primary/30 glass">
                 <img
@@ -102,7 +99,7 @@ const HeroSection = () => {
                   className="w-full h-full object-cover"
                 />
               </div>
-              
+
               {/* Status badge */}
               <div className="absolute -bottom-2 left-1/2 -translate-x-1/2">
                 <div className="flex items-center gap-2 px-4 py-1.5 glass rounded-full border border-success/30">
