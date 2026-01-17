@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ChevronDown, Linkedin, Github, Mail, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBackground from "@/assets/Gemini_Generated_Image.png";
+import heroBackground from "@/assets/hero-background.jpg";
 import profilePicture from "@/assets/PXL_20250809_130016659~2.jpg";
 
 const HeroSection = () => {
@@ -27,11 +27,10 @@ const HeroSection = () => {
           backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          transform: 'scale(1.2)',
         }}
       >
-        {/* Overlay for readability - lighter overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/30 to-background/60" />
+        {/* Overlay for readability - dimmer overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/50 to-background/70" />
       </div>
       
       {/* Floating orbs */}
