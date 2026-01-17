@@ -44,6 +44,8 @@ import yoloImage2 from "@/assets/yolo-2.jpeg";
 import yoloImage3 from "@/assets/yolo-3.jpeg";
 import homeImage1 from "@/assets/home-1.png";
 import gountslateImage from "@/assets/Gountslate.jpeg";
+import robotImage from "@/assets/robot.jpeg";
+import mapImage from "@/assets/map.jpeg";
 
 const Index = () => {
   return (
@@ -357,6 +359,7 @@ const Index = () => {
                       technologies={["Arduino", "Accelerometer", "RF Module"]}
                       category="Robotics"
                       year="2020"
+                      image={robotImage}
                       githubUrl="https://github.com/K00LNERD"
                     />
                   </div>
@@ -390,6 +393,7 @@ const Index = () => {
                   { url: travelImage12, aspectRatio: "square" },
                   { url: travelImage13, aspectRatio: "square" },
                   { url: travelImage14, aspectRatio: "square" },
+                  { url: mapImage, aspectRatio: "landscape" },
                 ]}
               />
             </TimelineTile>
