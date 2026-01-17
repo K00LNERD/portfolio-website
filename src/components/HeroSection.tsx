@@ -102,7 +102,7 @@ const HeroSection = () => {
 
               {/* Status badge */}
               <div className="absolute -bottom-2 left-1/2 -translate-x-1/2">
-                <div className="flex items-center gap-2 px-4 py-1.5 glass rounded-full border border-success/30">
+                <div className="flex items-center gap-2 px-4 py-1.5 glass rounded-full border border-success/30 whitespace-nowrap">
                   <span className="w-2 h-2 bg-success rounded-full animate-pulse" />
                   <span className="text-xs font-medium text-success">Open to Work</span>
                 </div>
