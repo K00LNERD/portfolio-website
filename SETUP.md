@@ -6,7 +6,7 @@ This is a modern, interactive personal portfolio website built with React, TypeS
 ## Features
 - ✅ **CV Download Functionality** - Your CV is now downloadable from both the Hero section and Contact section
 - ✅ **Frontend Only** - No backend required, completely static website
-- ✅ **Modern Tech Stack** - React, TypeScript, Vite, Tailwind CSS, Framer Motion
+- ✅ **Modern Tech Stack** - React, TypeScript, Vite, Framer Motion
 - ✅ **Responsive Design** - Works perfectly on mobile, tablet, and desktop
 - ✅ **Smooth Animations** - Interactive scroll-based animations throughout
 - ✅ **Timeline Navigation** - Easy navigation through your career milestones
@@ -60,14 +60,12 @@ Simply replace the file at: `/public/Srijan Varma_CV.pdf` with your new CV (keep
 ├── public/              # Static assets
 │   └── Srijan Varma_CV.pdf  # Your CV file
 ├── src/
-│   ├── components/      # React components
-│   │   ├── HeroSection.tsx     # Landing page with CV download
-│   │   ├── ContactSection.tsx  # Contact section with CV download
-│   │   ├── TimelineNav.tsx     # Timeline navigation
-│   │   ├── ExperienceCard.tsx  # Work experience cards
-│   │   └── ...
-│   ├── App.tsx         # Main app component
-│   └── main.tsx        # Entry point
+│   ├── content.ts       # All text, dates, links and photo captions
+│   ├── index.css        # Colours, type and layout
+│   ├── sections/        # One file per section of the page
+│   ├── assets/site/     # Images the site uses
+│   ├── App.tsx          # Order of the sections
+│   └── main.tsx         # Entry point
 ├── package.json        # Dependencies and scripts
 └── vite.config.ts      # Vite configuration
 ```
@@ -96,27 +94,22 @@ npm run build
 
 ## Customization
 
-### Update Personal Information
-- **Hero Section**: Edit `src/components/HeroSection.tsx`
-- **Contact Info**: Edit `src/components/ContactSection.tsx`
-- **Experience**: Edit `src/pages/Index.tsx` - update the timeline data
-- **Skills**: Edit `src/components/SkillsSection.tsx`
+### Update text, jobs, projects and photos
+Most of it lives in `src/content.ts`. Section headings and intros are in `src/sections/`.
 
-### Update Colors/Theme
-Edit `tailwind.config.ts` to customize colors and styling.
+### Update colours
+Edit the variables at the top of `src/index.css`.
 
-### Add Photos
-Place images in `src/assets/` and import them in your components.
+### Add photos
+Place images in `src/assets/site/` and import them in `src/content.ts`.
 
 ## Tech Stack Details
 
 - **React 18** - UI framework
 - **TypeScript** - Type safety
 - **Vite** - Build tool & dev server
-- **Tailwind CSS** - Styling
+- **Plain CSS** - Styling
 - **Framer Motion** - Animations
-- **Lucide Icons** - Icon library
-- **Shadcn/ui** - UI components
 
 ## Browser Support
 - Chrome (latest)
