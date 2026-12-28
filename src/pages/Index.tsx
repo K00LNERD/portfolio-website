@@ -9,10 +9,14 @@ import PersonalSection from "@/components/PersonalSection";
 import ContactSection from "@/components/ContactSection";
 import ProjectCard from "@/components/ProjectCard";
 import techBackground from "@/assets/tech-background.jpg";
+import hostbooksImage1 from "@/assets/hostbooks-1.webp";
+import hostbooksImage2 from "@/assets/hostbooks-2.png";
+import hostbooksImage3 from "@/assets/hostbooks-3.webp";
 import cars24Image1 from "@/assets/cars24-1.jpeg";
 import cars24Image2 from "@/assets/cars24-2.jpeg";
 import anarchyImage1 from "@/assets/anarchy-1.png";
 import anarchyImage2 from "@/assets/anarchy-2.png";
+import anarchyVideo from "@/assets/anarchy-3.webm";
 import supakiImage1 from "@/assets/supaki-1.png";
 import supakiImage2 from "@/assets/supaki-2.png";
 import supakiImage3 from "@/assets/Supaki-3.png";
@@ -77,14 +81,56 @@ const Index = () => {
         <div id="timeline" className="container mx-auto px-4 md:px-6 py-12">
           <div className="max-w-4xl mx-auto space-y-6">
             
-            {/* Present - Product Management */}
+            {/* Present - HostBooks Ltd. */}
             <TimelineTile
               id="present"
-              year="2025"
+              year="2026"
               title="Product Management"
-              subtitle="CARS24 • Leading BRE Migration"
+              subtitle="HostBooks Ltd. • Enterprise ERP & AI Integrations"
               icon="work"
               isActive={true}
+            >
+              <ExperienceCard
+                company="HostBooks Ltd."
+                role="Product Manager"
+                duration="May 2026 - Present"
+                location="India"
+                description="Acting as the primary bridge between Business, Product, Technology, and Implementation teams to drive enterprise ERP integrations and AI-enabled financial workflows. Leading product and API discovery with strategic partners, translating partner and customer pain points into scalable product requirements and technical execution."
+                achievements={[
+                  "Owned product requirements and solution discovery for external partner ERP integrations across Business, Product, Tech, and Implementation teams",
+                  "Led product discovery for enterprise ERP use cases across manufacturing, HORECA, and professional-services ecosystems to identify gaps and prioritize adoption capabilities",
+                  "Partnered with Grant Thornton to define MVP vs. Phase 2 requirements for an AI-enabled financial management product mapped against existing ERP capabilities",
+                  "Drove API and integration discovery with technology partners, coordinating UI, API, and implementation stakeholders toward technical feasibility and execution",
+                  "Built an AI-powered lead-generation agent that identifies potential ERP prospects from publicly available company, hiring, and technology signals",
+                  "Developed automation and agent-based workflows using AI and low-code tooling",
+                ]}
+                technologies={[
+                  "Enterprise ERP",
+                  "API Integrations",
+                  "Product Discovery",
+                  "MVP Scoping",
+                  "AI Agents",
+                  "Low-Code Workflows",
+                  "Stakeholder Management",
+                ]}
+                media={[
+                  { type: "image", url: hostbooksImage1, alt: "HostBooks AI Sales Agent lead dashboard" },
+                  { type: "image", url: hostbooksImage2, aspectRatio: "portrait", alignTop: true, alt: "Lead intelligence profile with company scale and technology footprint" },
+                  { type: "image", url: hostbooksImage3, aspectRatio: "portrait", alignTop: true, alt: "Lead pain points, ERP alignment and tailored outreach email" },
+                ]}
+                customMediaLayout={true}
+                isCurrent={true}
+                variant="highlight"
+              />
+            </TimelineTile>
+
+            {/* CARS24 - Product Management Intern */}
+            <TimelineTile
+              id="cars24"
+              year="2025"
+              title="Product Management Intern"
+              subtitle="CARS24 • Leading BRE Migration"
+              icon="work"
             >
               <ExperienceCard
                 company="CARS24"
@@ -109,8 +155,6 @@ const Index = () => {
                   { type: "image", url: cars24Image2, aspectRatio: "portrait" },
                 ]}
                 customMediaLayout={true}
-                isCurrent={true}
-                variant="highlight"
               />
             </TimelineTile>
 
@@ -119,7 +163,7 @@ const Index = () => {
               id="blockchain-lead"
               year="2024"
               title="Blockchain Leadership"
-              subtitle="Sparkshift & Ethix Labs • Web3 Architecture"
+              subtitle="Sparkshift • Web3 Architecture"
               icon="work"
             >
               <div className="space-y-6">
@@ -130,6 +174,7 @@ const Index = () => {
                   description="Architected Web3 gaming infrastructure for a play-to-earn ecosystem. Led the development of comprehensive smart contract suite including Vesting, Airdrop, NFT, FT, and Marketplace contracts. Integrated Wallet-as-a-Service (WaaS) for seamless user onboarding."
                   achievements={[
                     "Designed and deployed complete smart contract ecosystem in 3 months",
+                    "Led a 6-member game development team through end-to-end token and marketplace integration",
                     "Integrated Wallet-as-a-Service for frictionless Web3 onboarding",
                     "Collaborated with 3D designers for immersive gaming experience",
                     "Established technical architecture for scalable gaming platform",
@@ -138,32 +183,7 @@ const Index = () => {
                   media={[
                     { type: "image", url: anarchyImage1, aspectRatio: "landscape" },
                     { type: "image", url: anarchyImage2, aspectRatio: "landscape" },
-                    { type: "video", url: "/anarchy-3.webm", aspectRatio: "landscape" },
-                  ]}
-                  customMediaLayout={true}
-                />
-                
-                <ExperienceCard
-                  company="Ethix Labs"
-                  role="Blockchain Lead"
-                  duration="May 2023 - Jan 2024"
-                  location="Remote"
-                  description="Led a team of 6 developers to deliver blockchain solutions generating $180K in revenue. Established technical standards and best practices while managing client relationships across global markets. Specialized in Algorand blockchain development."
-                  achievements={[
-                    "Generated $180K in revenue through strategic project delivery",
-                    "Led team of 6 developers across multiple blockchain projects",
-                    "Built NFT marketplaces and DeFi protocols on Algorand",
-                    "Established technical documentation and development standards",
-                  ]}
-                  metrics={[
-                    { value: 180, prefix: "$", suffix: "K", label: "Revenue Generated" },
-                    { value: 6, label: "Developers Led" },
-                  ]}
-                  technologies={["Algorand", "Smart Contracts", "NFT Marketplace", "DeFi", "PyTeal"]}
-                  media={[
-                    { type: "image", url: ethixImage1, aspectRatio: "landscape" },
-                    { type: "image", url: ethixImage2, aspectRatio: "landscape" },
-                    { type: "image", url: ethixImage3, aspectRatio: "landscape" },
+                    { type: "video", url: anarchyVideo, aspectRatio: "landscape" },
                   ]}
                   customMediaLayout={true}
                 />
@@ -173,35 +193,80 @@ const Index = () => {
             {/* Developer Foundations */}
             <TimelineTile
               id="blockchain-dev"
-              year="2022-23"
+              year="2022-24"
               title="Developer Foundations"
-              subtitle="KnowFly Labs • Blockchain Infrastructure"
+              subtitle="Polyverse, KnowFly Labs, Ethix Labs & Antier Solutions"
               icon="work"
             >
-              <ExperienceCard
-                company="KnowFly Labs"
-                role="Blockchain Developer"
-                duration="Oct 2022 - Apr 2023"
-                description="Built the foundational blockchain infrastructure that powered the platform's growth from 0 to 50+ games. Created reusable NFT/FT templates and integrated wallet solutions managing 100K wallets and 250K NFTs."
-                achievements={[
-                  "Scaled platform from 0 to 50+ games onboarded",
-                  "Built wallet integration managing 100K+ user wallets",
-                  "Created 250K+ NFTs through optimized minting templates",
-                  "Developed comprehensive developer documentation",
-                ]}
-                metrics={[
-                  { value: 50, suffix: "+", label: "Games Onboarded" },
-                  { value: 100, suffix: "K", label: "Wallets Managed" },
-                  { value: 250, suffix: "K", label: "NFTs Created" },
-                ]}
-                technologies={["Algorand", "NFT Templates", "Wallet Integration", "APIs"]}
-                media={[
-                  { type: "image", url: supakiImage1, aspectRatio: "landscape" },
-                  { type: "image", url: supakiImage2, aspectRatio: "landscape" },
-                  { type: "image", url: supakiImage3, aspectRatio: "landscape" },
-                ]}
-                customMediaLayout={true}
-              />
+              <div className="space-y-6">
+                <ExperienceCard
+                  company="Polyverse"
+                  role="Freelance Blockchain Developer"
+                  duration="May 2023 - Mar 2024"
+                  description="Freelance developer for a client on Polyverse, an NFT marketplace, while preparing for the CAT."
+                  achievements={[
+                    "Worked on the Polyverse NFT marketplace for a freelance client",
+                    "Scored 98.24 percentile in the CAT alongside freelance work",
+                  ]}
+                  technologies={["NFT Marketplace", "Blockchain Development"]}
+                />
+
+                <ExperienceCard
+                  company="KnowFly Labs"
+                  role="Blockchain Developer"
+                  duration="Oct 2022 - Apr 2023"
+                  description="Built the foundational blockchain infrastructure that powered the platform's growth from 0 to 50+ games. Created reusable NFT/FT templates and integrated wallet solutions managing 100K wallets and 250K NFTs."
+                  achievements={[
+                    "Scaled platform from 0 to 50+ games onboarded",
+                    "Built wallet integration managing 100K+ user wallets",
+                    "Created 250K+ NFTs through optimized minting templates",
+                    "Developed comprehensive developer documentation",
+                  ]}
+                  metrics={[
+                    { value: 50, suffix: "+", label: "Games Onboarded" },
+                    { value: 100, suffix: "K", label: "Wallets Managed" },
+                    { value: 250, suffix: "K", label: "NFTs Created" },
+                  ]}
+                  technologies={["Algorand", "NFT Templates", "Wallet Integration", "APIs"]}
+                  media={[
+                    { type: "image", url: supakiImage1, aspectRatio: "landscape" },
+                    { type: "image", url: supakiImage2, aspectRatio: "landscape" },
+                    { type: "image", url: supakiImage3, aspectRatio: "landscape" },
+                  ]}
+                  customMediaLayout={true}
+                />
+
+                <ExperienceCard
+                  company="Ethix Labs"
+                  role="Freelance Blockchain Lead"
+                  duration="Jun 2022 - Sep 2022"
+                  location="Remote"
+                  description="Developed Algorand solutions for international clients on a freelance basis, spanning NFTs, marketplaces, and DeFi."
+                  achievements={[
+                    "Built NFT marketplaces and DeFi protocols on Algorand",
+                    "Established technical documentation and development standards",
+                  ]}
+                  technologies={["Algorand", "Smart Contracts", "NFT Marketplace", "DeFi", "PyTeal"]}
+                  media={[
+                    { type: "image", url: ethixImage1, aspectRatio: "landscape" },
+                    { type: "image", url: ethixImage2, aspectRatio: "landscape" },
+                    { type: "image", url: ethixImage3, aspectRatio: "landscape" },
+                  ]}
+                  customMediaLayout={true}
+                />
+
+                <ExperienceCard
+                  company="Antier Solutions Pvt. Ltd."
+                  role="Blockchain Developer Intern"
+                  duration="Jan 2022 - May 2022"
+                  description="Built DeFi and NFT products and their smart contracts across Solidity, Algorand, and Tezos, working in GitHub-based Agile sprints."
+                  achievements={[
+                    "Built smart contracts for Ultrade, a decentralized marketplace for a $180K client project",
+                    "Worked on the Red Mars launchpad and lememe staking products",
+                  ]}
+                  technologies={["Solidity", "Algorand", "Tezos", "Smart Contracts", "DeFi", "NFTs"]}
+                />
+              </div>
             </TimelineTile>
 
             {/* Education Journey */}

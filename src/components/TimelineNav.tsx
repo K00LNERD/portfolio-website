@@ -8,11 +8,11 @@ interface TimelineItem {
 }
 
 const timelineItems: TimelineItem[] = [
-  { id: "present", year: "2025", label: "Product Management" },
-  { id: "mba", year: "2024-26", label: "MBA Journey" },
+  { id: "present", year: "2026", label: "HostBooks Ltd." },
+  { id: "cars24", year: "2025", label: "CARS24" },
   { id: "blockchain-lead", year: "2024", label: "Blockchain Leadership" },
-  { id: "blockchain-dev", year: "2022-23", label: "Developer Foundations" },
-  { id: "education", year: "2019-23", label: "Education" },
+  { id: "blockchain-dev", year: "2022-24", label: "Developer Foundations" },
+  { id: "education", year: "2019-26", label: "Education" },
   { id: "projects", year: "Projects", label: "Side Projects" },
   { id: "personal", year: "Beyond", label: "Personal" },
 ];

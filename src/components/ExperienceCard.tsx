@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Calendar, MapPin, Image, Play, Plus } from "lucide-react";
+import { Calendar, MapPin } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import MetricCounter from "./MetricCounter";
 
@@ -15,6 +15,9 @@ interface MediaItem {
   url?: string;
   placeholder?: boolean;
   aspectRatio?: "landscape" | "portrait";
+  alt?: string;
+  /** Keep the top of the image visible when it is cropped (useful for screenshots) */
+  alignTop?: boolean;
 }
 
 interface ExperienceCardProps {
@@ -46,13 +49,6 @@ const ExperienceCard = ({
   variant = "default",
   customMediaLayout = false,
 }: ExperienceCardProps) => {
-  // Default to 3 placeholder media items if none provided
-  const displayMedia = media.length > 0 ? media : [
-    { type: "image" as const, placeholder: true },
-    { type: "image" as const, placeholder: true },
-    { type: "video" as const, placeholder: true },
-  ];
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 40 }}
@@ -75,9 +71,9 @@ const ExperienceCard = ({
         </div>
       )}
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* Main content - 2/3 width */}
-        <div className="lg:col-span-2 space-y-6">
+      <div className={`grid grid-cols-1 ${media.length > 0 ? "lg:grid-cols-3" : ""} gap-6`}>
+        {/* Main content */}
+        <div className={`${media.length > 0 ? "lg:col-span-2" : ""} space-y-6`}>
           {/* Header */}
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
             <div>
@@ -156,37 +152,22 @@ const ExperienceCard = ({
           )}
         </div>
 
-        {/* Media Gallery - 1/3 width */}
-        <div className="lg:col-span-1">
-          <h4 className="text-xs font-semibold text-foreground uppercase tracking-wider mb-3">
-            Gallery
-          </h4>
-          <div className={customMediaLayout ? "grid grid-cols-1 gap-3" : "grid grid-cols-2 lg:grid-cols-1 gap-3"}>
-            {displayMedia.map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.4, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className={`relative group ${item.type === "video" ? "" : "cursor-pointer"}`}
-              >
-                {item.placeholder ? (
-                  <div className="aspect-video rounded-xl bg-gradient-to-br from-muted/50 to-muted/30 border border-dashed border-muted-foreground/30 flex flex-col items-center justify-center gap-2 hover:border-primary/50 hover:bg-primary/5 transition-all">
-                    {item.type === "video" ? (
-                      <>
-                        <Play className="w-6 h-6 text-muted-foreground/50" />
-                        <span className="text-xs text-muted-foreground/50">Add Video</span>
-                      </>
-                    ) : (
-                      <>
-                        <Image className="w-6 h-6 text-muted-foreground/50" />
-                        <span className="text-xs text-muted-foreground/50">Add Image</span>
-                      </>
-                    )}
-                    <Plus className="absolute top-2 right-2 w-4 h-4 text-muted-foreground/30" />
-                  </div>
-                ) : (
+        {/* Media Gallery - 1/3 width - Only show if media is provided */}
+        {media.length > 0 && (
+          <div className="lg:col-span-1">
+            <h4 className="text-xs font-semibold text-foreground uppercase tracking-wider mb-3">
+              Gallery
+            </h4>
+            <div className={customMediaLayout ? "grid grid-cols-1 gap-3" : "grid grid-cols-2 lg:grid-cols-1 gap-3"}>
+              {media.map((item, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className={`relative group ${item.type === "video" ? "" : "cursor-pointer"}`}
+                >
                   <div className={`${item.aspectRatio === "portrait" ? "aspect-[3/4]" : "aspect-video"} rounded-xl overflow-hidden bg-black relative`}>
                     {item.type === "video" ? (
                       <video
@@ -204,16 +185,16 @@ const ExperienceCard = ({
                     ) : (
                       <img
                         src={item.url}
-                        alt="Project media"
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        alt={item.alt ?? "Project media"}
+                        className={`w-full h-full object-cover ${item.alignTop ? "object-top" : ""} group-hover:scale-105 transition-transform duration-300`}
                       />
                     )}
                   </div>
-                )}
-              </motion.div>
-            ))}
+                </motion.div>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </motion.div>
   );

@@ -10,7 +10,7 @@ const skillCategories: SkillCategory[] = [
   {
     name: "Product Management",
     color: "from-primary to-accent",
-    skills: ["Stakeholder Management", "Product Architecture", "Agile/Scrum", "Requirements Gathering", "Data Analysis", "A/B Testing"],
+    skills: ["Product Discovery", "MVP Scoping", "Stakeholder Management", "Product Architecture", "Agile/Scrum", "Requirements Gathering", "Data Analysis", "A/B Testing"],
   },
   {
     name: "Blockchain & Web3",
@@ -20,7 +20,7 @@ const skillCategories: SkillCategory[] = [
   {
     name: "Technical",
     color: "from-emerald-400 to-teal-500",
-    skills: ["Python", "Solidity", "Web3.js", "Git", "API Integration", "Testing & QA"],
+    skills: ["Python", "Solidity", "Web3.js", "Git", "API & ERP Integrations", "AI Agents", "Low-Code Automation", "Testing & QA"],
   },
   {
     name: "Business & Strategy",

@@ -4,10 +4,10 @@ import { TrendingUp, Users, Coins, FileCheck, Clock, Gamepad2, Wallet, Image } f
 
 const metrics = [
   { value: 75, prefix: "₹", suffix: "L", label: "Profit Impact", icon: TrendingUp },
-  { value: 180, prefix: "$", suffix: "K", label: "Revenue Generated", icon: Coins },
+  { value: 180, prefix: "$", suffix: "K", label: "Client Project Value", icon: Coins },
   { value: 10000, suffix: "+", label: "Records Validated", icon: FileCheck },
   { value: 66, suffix: "%", label: "TAT Reduction", icon: Clock },
-  { value: 6, label: "Developers Led", icon: Users },
+  { value: 6, label: "Team Members Led", icon: Users },
   { value: 50, suffix: "+", label: "Games Onboarded", icon: Gamepad2 },
   { value: 100, suffix: "K", label: "Wallets Managed", icon: Wallet },
   { value: 250, suffix: "K", label: "NFTs on Platform", icon: Image },
