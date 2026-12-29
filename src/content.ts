@@ -53,7 +53,7 @@ export interface Stop {
 /** Oldest first: the route is read left to right. */
 export const stops: Stop[] = [
   {
-    when: "2019 – 2023",
+    when: "Graduated in 2023",
     place: "VIT Vellore",
     role: "B.Tech, Electronics & Communication",
     text: "Sensor gloves, robots and hackathons. Coordinated VITTUC, a mock United Nations on AI regulation and green energy.",
@@ -106,12 +106,12 @@ export const stops: Stop[] = [
   },
   {
     when: "2024 – 2026",
-    place: "IIFT Kolkata",
+    place: "IIFT",
     role: "MBA, International Business",
     text: "Two years on strategy, markets and trade, with product management as the focus.",
     line: "study",
     image: iift,
-    alt: "The red IIFT Kolkata campus building beside the water",
+    alt: "The red IIFT campus building beside the water",
   },
   {
     when: "Apr – Jun 2025",
